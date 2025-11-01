@@ -52,6 +52,7 @@ You can customize the color scheme by modifying the CSS variables in `index.html
 
 **Minahil Fatima**
 - GitHub: [@Minahil2117](https://github.com/Minahil2117)
+- Weblink:[ @https://minahil2117.github.io/Student-Performance-Dashboard/]
 
 ## 🙏 Acknowledgments
 
